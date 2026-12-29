@@ -1,0 +1,5 @@
+City names: GeoNames (https://www.geonames.org), cities15000, licensed CC BY 4.0.
+Reduced to name, coordinates, country and time zone.
+
+Face recognition: SFace from OpenCV Zoo (https://github.com/opencv/opencv_zoo),
+Apache License 2.0 (see SFace-LICENSE.txt). Converted from ONNX to Core ML.

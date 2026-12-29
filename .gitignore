@@ -1,0 +1,20 @@
+.build/
+dist/
+.DS_Store
+.swiftpm/
+
+# Never commit personal media, exports or catalogs
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.mov
+*.heic
+*.zip
+memories*/
+mydata*/
+snapchat_export/
+catalog.json
+faces.json
+memories_history.*
+!assets/*.png
